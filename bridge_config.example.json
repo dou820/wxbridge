@@ -1,0 +1,21 @@
+{
+  "request_timeout": 300,
+  "context_header": true,
+  "cow_token": "sk-请替换为你自己的 CowAgent Chat API token",
+  "groups": [
+    {
+      "id": "45556964840@chatroom",
+      "name": "示例群名"
+    }
+  ],
+  "cow_model": "",
+  "cow_base": "http://127.0.0.1:9899",
+  "triggers": ["小吕，", "小吕,"],
+  "reply_at_sender": true,
+  "max_reply_chars": 1200,
+  "plain_mode": true,
+  "hybrid_mode": true,
+  "analysis_mode": true,
+  "analysis_limit": 160,
+  "analysis_chars": 8000
+}

@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# 本机运行数据与日志
+pipcache/
+tmp/
+wechatauto_logs/
+bridge.out
+bridge.err
+bridge.log
+*.log
+
+# 私密配置 / 凭据（绝对不要提交）
+bridge_config.json
+*_token.txt
+.env
+.DS_Store
+
+# 一次性探针脚本
+probe_*.py
+perf_*.py
